@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-duckduckgo-scraper",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Scrape DuckDuckGo search results into structured JSON with the Apify DuckDuckGo Scraper.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-duckduckgo-scraper",
+      "source": "./apify-duckduckgo-scraper",
+      "skills": "./",
+      "description": "Scrape DuckDuckGo search results into structured JSON. One item per page with ranked organic results carrying position, title, link, snippet, and favicon, across 42 region and language codes.",
+      "keywords": ["apify", "duckduckgo", "search", "serp", "scraper", "json", "seo", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
